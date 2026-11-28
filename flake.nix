@@ -22,7 +22,7 @@
             dontBuild = true;
 
             outputHashAlgo = "sha256";
-            outputHash = "sha256-YcCiZrgJS6UG+GIE1VgBIXbPMu8TU1YUb3a5Hk/5Yi8=";
+            outputHash = "sha256-9iWQ9nHBrZaPKoFIP5LR/Ov6m06+/Ol8AreKZNHmecg=";
             outputHashMode = "recursive";
 
             installPhase = ''
@@ -33,6 +33,7 @@
               clojure -P -M:build
               mkdir -p $out
               cp -r "$TMPDIR/home/.m2" "$out/.m2"
+              find "$out/.m2" -name '_remote.repositories' -delete
             '';
           };
 
