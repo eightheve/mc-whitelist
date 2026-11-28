@@ -22,7 +22,7 @@
             dontBuild = true;
 
             outputHashAlgo = "sha256";
-            outputHash = "sha256-ViMa0tPWdE21vwK2k8u311T037/cJ6Pg/OdN/gUBBMM=";
+            outputHash = "sha256-YcCiZrgJS6UG+GIE1VgBIXbPMu8TU1YUb3a5Hk/5Yi8=";
             outputHashMode = "recursive";
 
             installPhase = ''
